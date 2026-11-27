@@ -5,7 +5,7 @@
   "description": "Official modern SEO-compliant web platform for Beyond Alphabets — Rahul R. Puranik, World Record Signature & Handwriting Analyst",
   "scripts": {
     "dev": "next dev",
-    "build": "next build && node scripts/postbuild.mjs",
+    "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit"
   },
