@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Next.js build & static export outputs
+.next/
+out/
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# Local environment & Vercel CLI link
+.env
+.env*.local
+.vercel
+
+# OS & Debug
+.DS_Store
+Thumbs.db
+npm-debug.log*
+.playwright-mcp/
