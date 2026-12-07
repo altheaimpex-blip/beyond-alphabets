@@ -558,6 +558,34 @@ export interface GalleryItem {
 
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
+    id: "titos-goa-1",
+    image: "/images/gallery/titos-goa-1.jpg",
+    title: "Corporate Graphology Workshop at Tito's, Goa",
+    caption: "Rahul R. Puranik addressing the leadership and hospitality team at Tito's, Goa on how handwriting & signature patterns reflect workplace behavior, communication, and decision-making.",
+    category: "Workshops & Outreach",
+  },
+  {
+    id: "titos-goa-2",
+    image: "/images/gallery/titos-goa-2.jpg",
+    title: "Interactive Session with Tito's Goa Employees",
+    caption: "Employees at Tito's, Goa engaging in a live demonstration of graphology and the real-world consequences of signature & stroke dynamics in professional life.",
+    category: "Workshops & Outreach",
+  },
+  {
+    id: "vnit-nagpur-1",
+    image: "/images/gallery/vnit-nagpur-1.jpg",
+    title: "Student Focus & Stress-Management Workshop at VNIT, Nagpur",
+    caption: "Rahul R. Puranik guiding first-year engineering students at Visvesvaraya National Institute of Technology (VNIT), Nagpur on overcoming depression, anxiety, and academic pressure through graphology.",
+    category: "Workshops & Outreach",
+  },
+  {
+    id: "vnit-nagpur-2",
+    image: "/images/gallery/vnit-nagpur-2.jpg",
+    title: "VNIT Nagpur First-Year Counselling & Concentration Session",
+    caption: "Interactive roundtable at VNIT, Nagpur helping first-year students build emotional resilience, sharpen study concentration, and handle competitive academic pressure.",
+    category: "Workshops & Outreach",
+  },
+  {
     id: "21",
     image: "/images/gallery/21.jpg",
     title: "World Book of Records Certificate (UK)",

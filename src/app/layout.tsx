@@ -3,6 +3,7 @@ import {
   Cormorant_Garamond,
   Plus_Jakarta_Sans,
   Alex_Brush,
+  Allura,
 } from "next/font/google";
 import "./globals.css";
 import { SITE_CONFIG } from "@/data/site-data";
@@ -30,6 +31,13 @@ const alexBrush = Alex_Brush({
   subsets: ["latin"],
   weight: ["400"],
   variable: "--font-alex-brush",
+  display: "swap",
+});
+
+const allura = Allura({
+  subsets: ["latin"],
+  weight: ["400"],
+  variable: "--font-allura",
   display: "swap",
 });
 
@@ -103,7 +111,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${cormorant.variable} ${jakarta.variable} ${alexBrush.variable}`}
+      className={`${cormorant.variable} ${jakarta.variable} ${alexBrush.variable} ${allura.variable}`}
     >
       <body className="min-h-screen flex flex-col bg-ivory text-ink antialiased">
         <GlobalSchema />

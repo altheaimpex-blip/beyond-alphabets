@@ -58,7 +58,7 @@ export function BrandMark({
 
       <div className="flex flex-col leading-none">
         <span
-          className={`font-serif text-[23px] sm:text-[26px] font-semibold tracking-tight whitespace-nowrap ${
+          className={`font-serif text-[25px] sm:text-[28px] font-semibold tracking-tight whitespace-nowrap ${
             inverted ? "text-ivory" : "text-obsidian"
           }`}
         >
@@ -71,7 +71,7 @@ export function BrandMark({
         </span>
         {!compact && (
           <span
-            className={`text-[11.5px] sm:text-[13px] uppercase tracking-[0.09em] sm:tracking-[0.14em] mt-1 font-medium whitespace-nowrap ${
+            className={`text-[13.5px] sm:text-[15px] uppercase tracking-[0.09em] sm:tracking-[0.14em] mt-1 font-medium whitespace-nowrap ${
               inverted ? "text-ivory/75" : "text-graphite"
             }`}
           >

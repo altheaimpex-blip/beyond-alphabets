@@ -45,9 +45,9 @@ export default function HomePage() {
                 <span>World Book of Records, London • Est. 1999</span>
               </div>
 
-              <h1 className="font-serif text-4xl sm:text-5xl lg:text-[54px] font-semibold tracking-tight text-obsidian leading-[1.06]">
+              <h1 className="font-allura text-4xl sm:text-5xl lg:text-[54px] font-normal tracking-tight text-obsidian leading-[1.06]">
                 A Signature Is the{" "}
-                <span className="italic text-gold-dark font-medium">
+                <span className="italic text-[#02a8f2] font-medium">
                   Last Transit
                 </span>{" "}
                 of the Subconscious Mind.
@@ -151,64 +151,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 2. METRICS & RECORD BAR */}
-      <section className="bg-obsidian text-ivory border-b border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
-            {STATS.map((stat) => (
-              <div
-                key={stat.label}
-                className="border-l border-gold/35 pl-4 sm:pl-5 space-y-1"
-              >
-                <div className="font-serif text-3xl sm:text-4xl font-semibold text-gold-light">
-                  {stat.value}
-                </div>
-                <div className="text-sm font-semibold text-ivory">
-                  {stat.label}
-                </div>
-                <div className="text-xs text-ivory/65">{stat.detail}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 3. INSTITUTIONAL TRUST STRIP */}
-      <section className="bg-vellum/65 border-b border-parchment py-8">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-6">
-            <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-dark">
-              Institutional Collaborations, Law Enforcement &amp; Recognition
-            </span>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {INSTITUTIONAL_PARTNERS.map((partner) => (
-              <div
-                key={partner.name}
-                className="rounded-2xl bg-white/90 border border-parchment px-5 py-4 flex items-start justify-between gap-3"
-              >
-                <div>
-                  <h3 className="text-sm font-semibold text-obsidian">
-                    {partner.name}
-                  </h3>
-                  <p className="text-xs text-graphite mt-0.5">{partner.note}</p>
-                </div>
-                <span className="shrink-0 rounded-full bg-ivory px-2.5 py-1 text-[10px] font-semibold text-gold-dark border border-parchment">
-                  {partner.role}
-                </span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* 4. CORE SERVICES BENTO GRID */}
       <section className="py-16 sm:py-22 bg-ivory">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
             <div className="max-w-2xl space-y-3">
               <SectionEyebrow>Specialized Practice Pillars</SectionEyebrow>
-              <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-obsidian leading-tight">
+              <h2 className="font-allura text-3xl sm:text-4xl lg:text-5xl font-normal text-obsidian leading-tight">
                 Precision Graphology Across Personal, Corporate &amp; Forensic Realms
               </h2>
             </div>
@@ -333,6 +282,57 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* 2. METRICS & RECORD BAR */}
+      <section className="bg-obsidian text-ivory border-b border-white/10">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+            {STATS.map((stat) => (
+              <div
+                key={stat.label}
+                className="border-l border-gold/35 pl-4 sm:pl-5 space-y-1"
+              >
+                <div className="font-serif text-3xl sm:text-4xl font-semibold text-gold-light">
+                  {stat.value}
+                </div>
+                <div className="text-sm font-semibold text-ivory">
+                  {stat.label}
+                </div>
+                <div className="text-xs text-ivory/65">{stat.detail}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 3. INSTITUTIONAL TRUST STRIP */}
+      <section className="bg-vellum/65 border-b border-parchment py-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-6">
+            <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-dark">
+              Institutional Collaborations, Law Enforcement &amp; Recognition
+            </span>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {INSTITUTIONAL_PARTNERS.map((partner) => (
+              <div
+                key={partner.name}
+                className="rounded-2xl bg-white/90 border border-parchment px-5 py-4 flex items-start justify-between gap-3"
+              >
+                <div>
+                  <h3 className="text-sm font-semibold text-obsidian">
+                    {partner.name}
+                  </h3>
+                  <p className="text-xs text-graphite mt-0.5">{partner.note}</p>
+                </div>
+                <span className="shrink-0 rounded-full bg-ivory px-2.5 py-1 text-[10px] font-semibold text-gold-dark border border-parchment">
+                  {partner.role}
+                </span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* 5. ACCOMPLISHMENTS & OWNER SPOTLIGHT */}
       <section className="py-16 sm:py-22 bg-white border-y border-parchment">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -371,7 +371,7 @@ export default function HomePage() {
 
             <div className="lg:col-span-7 space-y-6">
               <SectionEyebrow>Founder &amp; World Record Laureate</SectionEyebrow>
-              <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-obsidian leading-tight">
+              <h2 className="font-allura text-3xl sm:text-4xl lg:text-5xl font-normal text-obsidian leading-tight">
                 Two Decades of Decoding Minds, Advising Courts &amp; Transforming Signatures
               </h2>
               <p className="text-graphite text-base leading-relaxed">
